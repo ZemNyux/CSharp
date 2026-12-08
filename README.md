@@ -1,4 +1,3 @@
-[Csharp-README.md](https://github.com/user-attachments/files/36067835/Csharp-README.md)
 # 🧠 Csharp — курс ООП в C# (19 уроков + финальный проект)
 
 ![Language](https://img.shields.io/badge/language-C%23-purple) ![.NET](https://img.shields.io/badge/.NET-9.0%20%2F%2010.0-blue) ![IDE](https://img.shields.io/badge/IDE-Visual%20Studio%202022-5C2D91) ![Lessons](https://img.shields.io/badge/%D1%83%D1%80%D0%BE%D0%BA%D0%B8-1%E2%80%9319%20%D0%9E%D0%9E%D0%9F-orange) ![Topics](https://img.shields.io/badge/topics-OOP%20%C2%B7%20delegates%20%C2%B7%20events%20%C2%B7%20LINQ%20%C2%B7%20EF%20Core-green)
