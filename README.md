@@ -32,12 +32,12 @@
 1. Клонуйте репозиторій:
 
    ```bash
-   git clone https://github.com/Nikitabarbados/CSharp
+   git clone https://github.com/ZemNyux/CSharp.git
    ```
 2. Перейдіть у директорію:
 
    ```bash
-   cd online-store
+   cd CSharp/online_store_project
    ```
 3. Відкрийте проєкт у середовищі розробки (Visual Studio).
 4. Запустіть команду:
@@ -73,7 +73,7 @@
 
 ---
 
-📜 Ліцензія
+## 📜 Ліцензія
 
 Цей проєкт поширюється під ліцензією **MIT**.
 Ви можете вільно використовувати та змінювати код.
