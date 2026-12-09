@@ -13,7 +13,9 @@ namespace OnlineStore
             var milk = new Product("Молоко", 30.0, 3);
             var bread = new Product("Хліб", 25.0, 2);
 
-            apple.PriceChanged += (p, oldP, newP)
+            // Підписка на подію PriceChanged: лямбда з трьома параметрами
+            // (Product product, double oldPrice, double newPrice) — див. Models/Product.cs
+            apple.PriceChanged += (p, oldP, newP) =>
             {
                 Console.WriteLine($"[EVENT] Ціна {p.Name} змінена з {oldP} на {newP}");
             };
@@ -25,12 +27,12 @@ namespace OnlineStore
             ivan.Buy(milk);
 
             var cart = ivan.Cart;
-            cart += (bread, 1); 
+            cart += (bread, 1); // operator + : додаємо товар у кошик кортежем
             Console.WriteLine(cart.ToString());
 
             for (int i = 0; i < cart.Count; i++)
             {
-                var item = cart[i];
+                var item = cart[i]; // індексатор повертає (Product product, int qty)
                 Console.WriteLine($"Item {i}: {item.Name} - {item.Price} грн");
             }
 
