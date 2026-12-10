@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 
 class StudentManagementException : ApplicationException
 {
@@ -278,7 +278,7 @@ class Group
         count--;
     }
 
-    public static bool operator == Ф(Group g1, Group g2)
+    public static bool operator == (Group g1, Group g2)
     {
         if (ReferenceEquals(g1, g2))
             return true;
